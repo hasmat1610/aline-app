@@ -1,0 +1,984 @@
+:root {
+  /* Override Bootstrap Variables */
+  --bs-primary: #7601BC;
+  --bs-secondary: #615469;
+  --bs-dark: #13001F;
+  --bs-light: #F1F0F2;
+  --bs-danger: #FC5E5E;
+  --bs-info: #40436D;
+
+  --bs-body-bg: #fff;
+  --bs-body-color: #23253C;
+
+  --primaryColor: #7601BC;
+  --secondaryColor: #615469;
+  --darkColor: #13001F;
+  --lightColor: #F1F0F2;
+  --dangerColor: #FC5E5E;
+  --infoColor: #40436D;
+  --bodyBg: #F9F4F0;
+  --bodyColor: #23253C;
+  --whiteColor: #ffffff;
+  --blackColor: #000000;
+
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-manrope);
+}
+
+*,
+*::before,
+*::after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-overflow-scrolling: touch;
+}
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--whiteColor);
+  scroll-behavior: smooth;
+  font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--secondaryColor);
+}
+
+.container {
+  --bs-gutter-x: 24px;
+  max-width: 1344px;
+  padding-inline: 24px;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+optgroup,
+textarea {
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  opacity: 1;
+  background-color: #0000;
+  border-radius: 0;
+  outline-color: transparent;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 500;
+  font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
+}
+
+.btn {
+  --bs-btn-padding-x: 24px;
+  --bs-btn-padding-y: 9px;
+  --bs-btn-font-size: 14px;
+  --bs-btn-font-weight: 700;
+  --bs-btn-line-height: 20px;
+  --bs-btn-border-radius: 16px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  letter-spacing: 0;
+}
+
+.btn.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+  --bs-btn-focus-shadow-rgb: 13, 110, 253;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--bs-primary);
+  --bs-btn-active-border-color: var(--bs-primary);
+  --bs-btn-active-shadow: inset 0 3px 5px #00000020;
+  --bs-btn-disabled-color: var(--bs-primary);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--bs-primary);
+}
+
+h1,
+.h1 {
+  font-size: 48px;
+  line-height: 66px;
+  font-weight: 700;
+}
+
+h2,
+.h2 {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+}
+
+h3,
+.h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+}
+
+h4,
+.h4 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+h5,
+.h5 {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+h6,
+.h6 {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background: #7601BC;
+  border: none;
+  color: #fff;
+  overflow: hidden;
+}
+
+.btn.btn-h48 {
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 48px;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(25px);
+}
+
+.text-red {
+  color: #FF6262;
+}
+
+.form-control {
+  color: var(--darkColor);
+  padding: 8px 16px;
+  border: 1px solid #ECECF0;
+  border-radius: 16px;
+  min-height: 48px;
+  box-shadow: none;
+  background: #fff;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--primaryColor);
+}
+
+.form-control::-webkit-input-placeholder {
+  color: #A7A9BC;
+}
+
+.form-control::-moz-placeholder {
+  color: #A7A9BC;
+}
+
+.form-control:-ms-input-placeholder {
+  color: #A7A9BC;
+}
+
+.form-control:-moz-placeholder {
+  color: #A7A9BC;
+}
+
+.form-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.form-control.is-invalid:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.form-control.is-invalid,
+.was-validated .form-control:invalid {
+  background: #fff;
+}
+
+.form-control:disabled {
+  opacity: 1;
+  color: #66698A;
+  background-color: #F5F5F7;
+  font-weight: 500;
+}
+
+.link-btn {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--darkColor);
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  text-decoration: underline;
+  text-decoration-thickness: .5px;
+  transition: all 0.8s;
+}
+
+.link-btn i.icon-circle-arrow-right {
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+}
+
+.link-btn:hover {
+  color: var(--primaryColor);
+}
+
+.form-group {
+  position: relative;
+  margin: 0 0 24px;
+}
+
+.form-group label {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--darkColor);
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.form-group .form-control {
+  min-height: 56px;
+  border-radius: 12px;
+}
+
+.form-inner-input {
+  display: inline-flex;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+}
+
+.btn-password {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: auto;
+  padding: 2px 16px 0 0;
+  color: #23253C;
+  font-size: 24px;
+  border: none;
+}
+
+.form-control.pass-control {
+  padding-right: 52px;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.checkbox-dv {
+  position: relative;
+  margin: 0 0 24px;
+}
+
+.checkbox-label,
+.radio-label {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.checkbox-label .checkbox-input,
+.radio-label .radio-input {
+  display: none;
+}
+
+.checkbox-label .txt-checkbox-span,
+.radio-label .txt-radio-span {
+  padding: 0 0 0 32px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.checkbox-label .txt-checkbox-span::before,
+.radio-label .txt-radio-span::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 0;
+  border-radius: 4px;
+  border: 2px solid #A7A9BC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.checkbox-label .txt-checkbox-span::after {
+  content: "\e903";
+  font-family: 'icomoon' !important;
+  color: var(--whiteColor);
+  position: absolute;
+  left: 0;
+  top: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  width: 20px;
+  height: 20px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.radio-label .txt-radio-span::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background-color: var(--darkColor);
+  position: absolute;
+  top: 6px;
+  left: 4px;
+  opacity: 0;
+  border-radius: 50%;
+}
+
+.radio-label .txt-radio-span:before {
+  border-radius: 50%;
+}
+
+.checkbox-label input:checked+.txt-checkbox-span::before {
+  background: var(--darkColor);
+  border-color: var(--darkColor);
+}
+
+.radio-label input:checked+.txt-radio-span::before {
+  border-color: var(--darkColor);
+}
+
+.checkbox-label input:checked+.txt-checkbox-span::after,
+.radio-label input:checked+.txt-radio-span::after {
+  opacity: 1;
+}
+
+.checkbox-label a {
+  color: var(--darkColor);
+  gap: 4px;
+  font-weight: 700;
+  transition: all .8s;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
+}
+
+.checkbox-label a:hover {
+  color: var(--primaryColor);
+}
+
+.checkbox-card,
+.radio-card {
+  display: grid;
+  gap: 24px;
+}
+
+.radio-card .radio-label,
+.checkbox-card .checkbox-label {
+  width: 100%;
+  cursor: pointer !important;
+}
+
+.checkbox-card .checkbox-label .txt-checkbox-span,
+.radio-card .radio-label .txt-radio-span {
+  border: 1px solid #ececf0;
+  border-radius: 12px;
+  width: 100%;
+  padding: 12px 16px 12px 52px;
+  min-height: 56px;
+  color: var(--darkColor);
+  font-weight: 500;
+}
+
+.checkbox-card .checkbox-label .txt-checkbox-span::before,
+.radio-card .radio-label .txt-radio-span::before {
+  top: 17px;
+  left: 18px;
+}
+
+.checkbox-card .checkbox-label .txt-checkbox-span::after {
+  top: 18px;
+  left: 18px;
+}
+
+.radio-card .radio-label .txt-radio-span::after {
+  top: 21px;
+  left: 22px;
+}
+
+.checkbox-card .checkbox-label input:checked+.txt-checkbox-span,
+.radio-card .radio-label input:checked+.txt-radio-span {
+  background-color: #F5F5F7;
+}
+
+.checkbox-qst-dv .checkbox-label .txt-checkbox-span {
+  color: var(--darkColor);
+  font-weight: 500;
+  padding-top: 1px;
+  cursor: pointer;
+}
+
+.checkbox-dv.checkbox-qst-dv {
+  margin-bottom: 16px;
+}
+
+body .select-pre-new__control {
+  min-height: 56px;
+  border-radius: 12px;
+  border-color: #ececf0;
+}
+
+body .select-pre-new__control .select-pre-new__indicator {
+  padding: 0;
+  margin-right: 16px;
+}
+
+body .select-pre-new__control .select-pre-new__indicator-separator {
+  display: none;
+}
+
+body .select-pre-new__control .select-pre-new__indicator svg {
+  display: none;
+}
+
+body .select-pre-new__control .select-pre-new__indicator::before {
+  content: "\e921";
+  font-family: 'icomoon' !important;
+  color: #23253C;
+  font-size: 16px;
+}
+
+body .select-pre-new__value-container {
+  padding: 0 0 0 16px;
+}
+
+body .form-phone-row .select-pre-new__control {
+  min-width: 120px;
+}
+
+body .select-pre-new__menu {
+  border: 1px solid #ececf0;
+  box-shadow: none;
+  border-radius: 12px;
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+body .select-pre-new__menu .select-pre-new__menu-list {
+  padding: 8px 0;
+  max-height: 216px;
+}
+
+body .select-pre-new__menu .select-pre-new__option--is-selected {
+  background-color: var(--primaryColor);
+}
+
+.form-phone-row {
+  display: flex;
+  gap: 8px;
+}
+
+.select-pre-new__option {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.otp-code-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 376px;
+}
+
+.otp-code-inputs input {
+  flex: 1;
+}
+
+.email-vrf-form-group p {
+  margin: 0;
+  font-weight: 500;
+  color: var(--darkColor);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.email-vrf-form-group .icon-edit {
+  color: var(--primaryColor);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.link-btn.link-line {
+  text-decoration: underline;
+  text-decoration-thickness: .5px;
+}
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Skip links */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 1000;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 6px;
+}
+
+*:focus {
+  outline: 0px solid #0066cc;
+  outline-offset: 0px;
+}
+
+@media (prefers-contrast: high) {
+  *:focus {
+    outline: 0px solid #000;
+    outline-offset: 0px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
+}
+
+.required-indicator {
+  color: #FC5E5E;
+  margin-left: 2px;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #FC5E5E;
+  font-size: 0.875rem;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-group-error input,
+.form-group-error .select-new__control {
+  border-color: #FC5E5E !important;
+}
+
+.date-picker-dv {
+  width: 100%;
+}
+
+.date-picker-group .react-datepicker-wrapper {
+  width: 100%;
+}
+
+.date-picker-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.date-picker-row .icon-calendar {
+  pointer-events: none;
+  color: var(--darkColor);
+  font-size: 24px;
+  line-height: 1;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.date-picker-row .form-control {
+  padding-right: 50px;
+}
+
+.date-picker-row h2.react-datepicker__current-month {
+  line-height: 1;
+  margin: 0 0 10px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+}
+
+.date-picker-row .react-datepicker__header__dropdown {
+  font-size: 14px;
+  line-height: 1;
+  font-family: var(--font-manrope);
+  font-weight: 500;
+}
+
+.cst-datepicker-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 0px 12px;
+}
+
+.cst-datepicker-header .form-group {
+  margin: 0;
+}
+
+body .cst-datepicker-header .select-pre-new__control {
+  min-height: 32px;
+  border-radius: 8px;
+}
+
+body .cst-datepicker-header .select-pre-new__value-container {
+  padding-left: 8px;
+  padding-right: 4px;
+}
+
+body .cst-datepicker-header .select-pre-new__control .select-pre-new__indicator {
+  margin-right: 8px;
+}
+
+body .cst-datepicker-header .select-pre-new__control .select-pre-new__indicator:before {
+  font-size: 12px;
+}
+
+.cst-datepicker-header .date-slt-grp {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+}
+
+.cst-datepicker-header .btn {
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 30px;
+  padding: 0;
+  display: flex;
+  min-height: 30px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.btn.date-next-btn .icon-chevron-down {
+  transform: rotate(-90deg);
+  left: 1px;
+  position: relative;
+}
+
+.btn.date-prev-btn .icon-chevron-down {
+  transform: rotate(90deg);
+  left: -1px;
+  position: relative;
+}
+
+.react-datepicker__day-name {
+  font-weight: 700;
+  color: var(--darkColor);
+}
+
+.cst-datepicker-header .select-pre-new__option {
+  padding-inline: 4px;
+}
+
+body .select-pre-new__menu .select-pre-new__menu-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+body .select-pre-new__menu .select-pre-new__menu-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+body .select-pre-new__menu .select-pre-new__menu-list::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #A7A9BC;
+}
+
+body .select-pre-new__menu .select-pre-new__menu-list::-webkit-scrollbar-thumb:hover {
+  background-color: #a7a7a7;
+}
+
+.date-picker-row .react-datepicker__header {
+  background-color: #F9F4F0;
+  border-bottom: 1px solid #F2E6DE;
+}
+
+body .react-datepicker {
+  font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
+  color: var(--darkColor);
+  border-color: #F2E6DE !important;
+}
+
+body .react-datepicker-popper {
+  z-index: 101;
+}
+
+body .react-datepicker__triangle {
+  display: none;
+}
+
+body .react-datepicker__day:hover,
+body .react-datepicker__month-text:hover,
+body .react-datepicker__quarter-text:hover,
+body .react-datepicker__year-text:hover,
+body .react-datepicker__day--selected,
+body .react-datepicker__day--in-range,
+body .react-datepicker__month-text--selected,
+body .react-datepicker__month-text--in-range,
+body .react-datepicker__quarter-text--selected,
+body .react-datepicker__quarter-text--in-range,
+body .react-datepicker__year-text--selected,
+body .react-datepicker__year-text--in-range,
+body .react-datepicker__day--keyboard-selected,
+body .react-datepicker__month-text--keyboard-selected,
+body .react-datepicker__quarter-text--keyboard-selected,
+body .react-datepicker__year-text--keyboard-selected {
+  background-color: #737fff !important;
+  color: #fff !important;
+}
+
+.input_date_group_list {
+  display: grid;
+  gap: 24px;
+}
+
+.input_date_group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.input_date_group .form-group {
+  margin: 0;
+}
+
+.radio-card .radio-label .txt-radio-span small {
+  color: #66698A;
+}
+
+.checkbox-inline .checkbox-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.form-group textarea.form-control {
+  min-height: 128px;
+  padding-top: 10px;
+  resize: none;
+}
+
+@media (max-width:1200px) {
+  .form-group label {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .form-group .form-control {
+    min-height: 48px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .btn-password {
+    height: 47px;
+    font-size: 22px;
+  }
+
+  .radio-label,
+  .checkbox-label {
+    font-size: 14px;
+  }
+
+  body .select-pre-new__control {
+    min-height: 48px;
+  }
+
+  body .select-pre-new__value-container {
+    font-size: 14px;
+  }
+
+  body .form-phone-row .select-pre-new__control {
+    min-width: 110px;
+  }
+
+  body .select-pre-new__control .select-pre-new__indicator::before {
+    font-size: 14px;
+  }
+
+  .link-btn {
+    font-size: 14px;
+  }
+
+  .link-btn i.icon-circle-arrow-right {
+    font-size: 18px;
+  }
+
+  .btn.btn-h48 {
+    font-size: 14px;
+  }
+
+  .checkbox-label .txt-checkbox-span:before,
+  .radio-label .txt-radio-span:before {
+    top: 1px;
+  }
+
+  .checkbox-label .txt-checkbox-span:after {
+    top: 2px;
+  }
+
+  .radio-label .txt-radio-span:after {
+    top: 5px;
+  }
+
+  .checkbox-card,
+  .radio-card {
+    gap: 16px;
+  }
+
+  .date-picker-row .icon-calendar {
+    top: 14px;
+    font-size: 20px;
+  }
+
+  .input_date_group,
+  .input_date_group_list {
+    gap: 16px;
+  }
+}
+
+@media (max-width:992px) {
+  .container {
+    padding-inline: 16px;
+  }
+}
+
+@media (max-width:767px) {
+  .btn.btn-h48 {
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 40px;
+    padding-inline: 16px;
+    border-radius: 12px;
+  }
+
+  .form-control {
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 12px;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+  }
+
+  .checkbox-label .txt-checkbox-span:before,
+  .radio-label .txt-radio-span:before {
+    border-width: 1px;
+    width: 18px;
+    height: 18px;
+    top: 2px;
+  }
+
+  .checkbox-label .txt-checkbox-span:after {
+    top: 2px;
+    width: 18px;
+  }
+
+  .radio-label .txt-radio-span:after {
+    left: 3px;
+  }
+
+  .checkbox-label .txt-checkbox-span,
+  .radio-label .txt-radio-span {
+    padding-left: 26px;
+  }
+
+  .input_date_group,
+  .input_date_group_list {
+    gap: 12px;
+  }
+
+  .react-datepicker__month-container {
+    float: left;
+    min-width: 270px;
+  }
+
+
+}

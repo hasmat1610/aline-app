@@ -1,0 +1,222 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?2q30z');
+  src:  url('fonts/icomoon.eot?2q30z#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?2q30z') format('truetype'),
+    url('fonts/icomoon.woff?2q30z') format('woff'),
+    url('fonts/icomoon.svg?2q30z#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-bank-cards:before {
+  content: "\e900";
+}
+.icon-bell:before {
+  content: "\e901";
+}
+.icon-building-bank:before {
+  content: "\e902";
+}
+.icon-calendar-event:before {
+  content: "\e903";
+}
+.icon-camera:before {
+  content: "\e904";
+}
+.icon-chart-histogram:before {
+  content: "\e905";
+}
+.icon-check-2:before {
+  content: "\e906";
+}
+.icon-check-circle .path1:before {
+  content: "\e907";
+  color: rgb(118, 1, 188);
+}
+.icon-check-circle .path2:before {
+  content: "\e908";
+  margin-left: -1em;
+  color: rgb(118, 1, 188);
+}
+.icon-check-circle .path3:before {
+  content: "\e909";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-chevron-down:before {
+  content: "\e90a";
+}
+.icon-chevron-right .path1:before {
+  content: "\e90b";
+  color: rgb(231, 230, 233);
+}
+.icon-chevron-right .path2:before {
+  content: "\e90c";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-credit-card:before {
+  content: "\e90d";
+}
+.icon-cross:before {
+  content: "\e90e";
+}
+.icon-edit:before {
+  content: "\e90f";
+}
+.icon-eye:before {
+  content: "\e910";
+}
+.icon-eye-off:before {
+  content: "\e911";
+}
+.icon-facebook:before {
+  content: "\e912";
+}
+.icon-fill-x .path1:before {
+  content: "\e913";
+  color: rgb(231, 230, 233);
+}
+.icon-fill-x .path2:before {
+  content: "\e914";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-google-play:before {
+  content: "\e915";
+}
+.icon-id:before {
+  content: "\e916";
+}
+.icon-info-circle:before {
+  content: "\e917";
+}
+.icon-instagram:before {
+  content: "\e918";
+}
+.icon-invoice:before {
+  content: "\e919";
+}
+.icon-linkdian:before {
+  content: "\e91a";
+}
+.icon-logout:before {
+  content: "\e91b";
+}
+.icon-mail:before {
+  content: "\e91c";
+}
+.icon-menu:before {
+  content: "\e91d";
+}
+.icon-package:before {
+  content: "\e91e";
+}
+.icon-package-1:before {
+  content: "\e91f";
+}
+.icon-pen:before {
+  content: "\e920";
+}
+.icon-phone:before {
+  content: "\e921";
+}
+.icon-pin:before {
+  content: "\e922";
+}
+.icon-rocket:before {
+  content: "\e923";
+}
+.icon-setting:before {
+  content: "\e924";
+}
+.icon-shopping-cart:before {
+  content: "\e925";
+}
+.icon-star-filled:before {
+  content: "\e926";
+}
+.icon-tabler-eye:before {
+  content: "\e927";
+}
+.icon-tabler-icon-circle .path1:before {
+  content: "\e928";
+  color: rgb(19, 0, 31);
+}
+.icon-tabler-icon-circle .path2:before {
+  content: "\e929";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-tabler-icon-circle .path3:before {
+  content: "\e92a";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-tabler-line-rocket:before {
+  content: "\e92b";
+}
+.icon-tabler-rocket .path1:before {
+  content: "\e92c";
+  color: rgb(22, 195, 255);
+}
+.icon-tabler-rocket .path2:before {
+  content: "\e92d";
+  margin-left: -1em;
+  color: rgb(22, 195, 255);
+}
+.icon-tabler-rocket .path3:before {
+  content: "\e92e";
+  margin-left: -1em;
+  color: rgb(22, 195, 255);
+}
+.icon-tabler-rocket .path4:before {
+  content: "\e92f";
+  margin-left: -1em;
+  color: rgb(5, 101, 134);
+}
+.icon-tabler-trash:before {
+  content: "\e930";
+  color: #f44336;
+}
+.icon-trash:before {
+  content: "\e931";
+}
+.icon-truck-delivery:before {
+  content: "\e932";
+}
+.icon-twitter:before {
+  content: "\e933";
+}
+.icon-upload:before {
+  content: "\e934";
+}
+.icon-alert-triangle:before {
+  content: "\e935";
+}
+.icon-apple:before {
+  content: "\e936";
+}
+.icon-arrow-left:before {
+  content: "\e937";
+}
+.icon-arrows-up-down:before {
+  content: "\e938";
+}
